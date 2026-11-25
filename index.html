@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>a-horde-o-bees</title>
+<meta name="description" content="Independent developer of small apps, including Time Alive.">
+<link rel="icon" href="icons/time-alive.svg" type="image/svg+xml">
+<style>
+/* Bricolage Grotesque, served from this site (SIL Open Font License, see fonts/OFL.txt) */
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-display:swap;
+  src:url(fonts/bricolage-grotesque-latin.woff2) format("woff2")}
+:root{--bg:#EDEFF5;--surface:#F8F9FC;--ink:#22264A;--muted:#62678A;--line:#CDD0E0;color-scheme:light}
+@media (prefers-color-scheme: dark){:root{--bg:#13152A;--surface:#1C1F38;--ink:#E6E8F5;--muted:#959CC2;--line:#363A5E;color-scheme:dark}}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased;
+  font-family:"Bricolage Grotesque",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:640px;margin:0 auto;
+  padding:calc(env(safe-area-inset-top,0px) + 56px) max(20px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 64px) max(20px,env(safe-area-inset-left,0px))}
+h1{margin:0;font-size:clamp(2rem,8vw,3rem);font-weight:500;letter-spacing:-.025em;line-height:1.05}
+.lede{margin:10px 0 0;color:var(--muted);font-size:1.1rem}
+h2{margin:44px 0 12px;font-size:.8rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+a{color:inherit}
+.app{display:flex;align-items:center;gap:16px;padding:16px;border:1px solid var(--line);border-radius:8px;background:var(--surface);text-decoration:none}
+.app:hover{border-color:var(--ink)}
+.app img{width:64px;height:64px;border-radius:14px;flex:none}
+.app strong{display:block;font-size:1.15rem;font-weight:500}
+.app span{color:var(--muted)}
+p{margin:0 0 10px}
+.muted{color:var(--muted)}
+a:focus-visible{outline:2px solid #D3304D;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <h1>a-horde-o-bees</h1>
+  <p class="lede">Independent developer of small apps.</p>
+
+  <h2>Apps</h2>
+  <a class="app" href="https://time-alive.a-horde-o-bees.workers.dev/">
+    <img src="icons/time-alive.svg" alt="" width="64" height="64">
+    <div><strong>Time Alive</strong><span>See the time you’ve been alive, from years down to the current second.</span></div>
+  </a>
+
+  <h2>Privacy</h2>
+  <p>This site collects nothing and uses no cookies or tracking. Each app has its own policy: <a href="https://time-alive.a-horde-o-bees.workers.dev/privacy">Time Alive privacy policy</a>.</p>
+
+  <h2>Contact</h2>
+  <p>Questions and problems are welcome on GitHub: <a href="https://github.com/a-horde-o-bees">github.com/a-horde-o-bees</a>.</p>
+</main>
+</body>
+</html>
