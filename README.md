@@ -1,6 +1,6 @@
 # a-horde-o-bees.github.io
 
-The developer site for a-horde-o-bees, served by GitHub Pages at https://a-horde-o-bees.github.io
+The developer site for A Horde O Bees, served by GitHub Pages at https://a-horde-o-bees.github.io
 
 It is one static page with no build step: `index.html` lists the apps and links to their privacy policies. The typeface is hosted here (`fonts/`, SIL Open Font License) so the page loads nothing from other sites.
 
