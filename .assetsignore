@@ -1,0 +1,10 @@
+# Files in this repository that are not part of the site
+.git
+.github
+.gitignore
+.assetsignore
+.nojekyll
+.wrangler
+node_modules
+README.md
+wrangler.toml
