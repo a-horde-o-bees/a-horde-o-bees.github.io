@@ -1,6 +1,6 @@
 # Brand images
 
-The images used on the Google Play developer page. They are kept here for safekeeping and are not part of the site.
+The images used on the Google Play developer page. They are kept here for safekeeping and are not part of the site. The site serves its own copies of `bee.svg` and `honeycomb-tile.svg` from `icons/`, for the band at the top of the page; change both copies together.
 
 | File | What it is |
 |---|---|

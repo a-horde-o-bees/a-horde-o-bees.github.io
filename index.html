@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>A Horde O Bees</title>
 <meta name="description" content="Useful apps. No junk. Time Alive and Hourglass Timer.">
-<link rel="icon" href="icons/time-alive.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#000000">
 <style>
 /* Bricolage Grotesque, served from this site (SIL Open Font License, see fonts/OFL.txt) */
 @font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-display:swap;
@@ -15,8 +16,27 @@
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased;
   font-family:"Bricolage Grotesque",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+/* Brand band: black, with the honeycomb tile (icons/honeycomb-tile.svg) at a quarter of header scale:
+   cells 45.0333px apart, rows 39px apart. The honeycomb fades to plain black before the title,
+   so no lines run behind the text. Bees (icons/bee.svg, 62 x 86.25px) sit on cell centres. */
+.band{--tw:45.0333px;--th:78px;position:relative;overflow:hidden;color:#EDEFF5;
+  background:linear-gradient(#0000 64px,#000 136px),#000 url(icons/honeycomb-tile.svg) right 0 top 0 / var(--tw) var(--th) repeat}
+.wrap{position:relative;max-width:640px;margin:0 auto;
+  padding:calc(env(safe-area-inset-top,0px) + 152px) max(20px,env(safe-area-inset-right,0px)) 28px max(20px,env(safe-area-inset-left,0px))}
+.band .lede{color:#C3C7DE;font-size:1.15rem}
+.bee{position:absolute;width:62px;height:86.25px;margin:-43.125px 0 0 -31px}
+.b1{left:calc(100% - var(--tw)*2);top:var(--th);transform:rotate(30deg)}
+.b2,.b3{display:none}
+@media (min-width:720px){
+  .band{background-position:0 0,calc(50% + var(--tw)/2) 0}
+  .b1{left:calc(50% + var(--tw)*5)}
+}
+@media (min-width:1040px){
+  .b2{display:block;left:calc(50% + var(--tw)*9.5);top:calc(var(--th)/2);transform:rotate(-90deg)}
+  .b3{display:block;left:calc(50% - var(--tw)*10);top:var(--th);transform:rotate(150deg)}
+}
 main{max-width:640px;margin:0 auto;
-  padding:calc(env(safe-area-inset-top,0px) + 56px) max(20px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 64px) max(20px,env(safe-area-inset-left,0px))}
+  padding:0 max(20px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 64px) max(20px,env(safe-area-inset-left,0px))}
 h1{margin:0;font-size:clamp(2rem,8vw,3rem);font-weight:500;letter-spacing:-.025em;line-height:1.05}
 .lede{margin:10px 0 0;color:var(--muted);font-size:1.1rem}
 h2{margin:44px 0 12px;font-size:.8rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
@@ -33,9 +53,16 @@ a:focus-visible{outline:2px solid #D3304D;outline-offset:3px}
 </style>
 </head>
 <body>
+<header class="band">
+  <img class="bee b1" src="icons/bee.svg" alt="" width="62" height="86">
+  <img class="bee b2" src="icons/bee.svg" alt="" width="62" height="86">
+  <img class="bee b3" src="icons/bee.svg" alt="" width="62" height="86">
+  <div class="wrap">
+    <h1>A Horde O Bees</h1>
+    <p class="lede">Useful apps. No junk.</p>
+  </div>
+</header>
 <main>
-  <h1>A Horde O Bees</h1>
-  <p class="lede">Useful apps. No junk.</p>
 
   <h2>Apps</h2>
   <a class="app" href="https://time-alive.ahordeobees.com/">
