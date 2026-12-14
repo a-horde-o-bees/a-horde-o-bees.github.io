@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180.1333 312" width="180.1333" height="312">
+<!-- Seamless honeycomb tile: one horizontal pitch (104*sqrt(3) = 180.1333) by two row pitches (2*156 = 312). Pointy-top cells, circumradius 96, 6-unit stroke, same as the developer header at 4096x2304. -->
+<rect width="180.1333" height="312" fill="#000000"/>
+<path d="M0,-96L83.138,-48L83.138,48L0,96L-83.138,48L-83.138,-48ZM180.133,-96L263.272,-48L263.272,48L180.133,96L96.995,48L96.995,-48ZM0,216L83.138,264L83.138,360L0,408L-83.138,360L-83.138,264ZM180.133,216L263.272,264L263.272,360L180.133,408L96.995,360L96.995,264ZM90.067,60L173.205,108L173.205,204L90.067,252L6.928,204L6.928,108Z" fill="none" stroke="#2B2E4A" stroke-width="6" stroke-linejoin="round"/>
+</svg>
