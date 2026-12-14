@@ -3,7 +3,6 @@
 .github
 .gitignore
 .assetsignore
-.nojekyll
 .wrangler
 node_modules
 README.md

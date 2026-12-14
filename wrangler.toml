@@ -1,7 +1,7 @@
 name = "ahordeobees-com"
 compatibility_date = "2026-09-01"
 
-# The same page GitHub Pages serves from this repository, served at the developer's own domain.
+# The developer site, served at the developer's own domain.
 # Cloudflare builds this on every push to main (npx wrangler deploy) and creates the domain's
 # DNS record and certificate itself.
 routes = [{ pattern = "ahordeobees.com", custom_domain = true }]
