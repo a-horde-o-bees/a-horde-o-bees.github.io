@@ -1,8 +1,8 @@
 #!/bin/sh
-# Checks that the app text on index.html matches each app's Play store text.
+# Checks that each app's tagline on index.html matches its Play store short description.
 #
-# The page marks each block with <!-- store-text APP short|full --> ... <!-- /store-text -->.
-# The store text comes from packaging/store/text/{short,full}-description.txt in each app's
+# The page marks each tagline with <!-- store-text APP short --> ... <!-- /store-text -->.
+# The store text comes from packaging/store/text/short-description.txt in each app's
 # repository: a sibling checkout (../time-alive, ../hourglass-timer, or the directories named by
 # TIME_ALIVE_DIR and HOURGLASS_TIMER_DIR), or failing that the main branch on GitHub.
 # Whitespace is normalised and paragraphs are compared one per line.
@@ -50,7 +50,7 @@ for app in time-alive hourglass-timer; do
     time-alive) dir=${TIME_ALIVE_DIR:-$here/../time-alive} ;;
     hourglass-timer) dir=${HOURGLASS_TIMER_DIR:-$here/../hourglass-timer} ;;
   esac
-  for kind in short full; do
+  for kind in short; do
     file="$kind-description.txt"
     if ! from_page "$app" "$kind" > "$tmp/page"; then
       echo "index.html has no <!-- store-text $app $kind --> block" >&2; status=2; continue

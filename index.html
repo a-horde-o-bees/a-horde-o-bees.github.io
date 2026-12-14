@@ -41,7 +41,7 @@ h1{margin:0;font-size:clamp(2rem,8vw,3rem);font-weight:500;letter-spacing:-.025e
 .lede{margin:10px 0 0;color:var(--muted);font-size:1.1rem}
 h2{margin:44px 0 12px;font-size:.8rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 a{color:inherit}
-/* App cards: a plain frame per app with the store text and two actions at the foot.
+/* App cards: a plain frame per app with its tagline (the short store text) and two actions at the foot.
    From 720px the cards sit in two equal-height columns with the actions level. */
 :root{--hover:#EDEFF5;--ink-hover:#353A66;--focus:#D3304D}
 @media (prefers-color-scheme: dark){:root{--hover:#262A4A;--ink-hover:#FFFFFF;--focus:#FF6B85}}
@@ -51,8 +51,7 @@ a{color:inherit}
 .card img{width:64px;height:64px;border-radius:14px;flex:none}
 .card h3{margin:0;font-size:1.15rem;font-weight:500;line-height:1.3}
 .short{margin:0;color:var(--muted)}
-.desc{margin-top:14px}
-.foot{margin-top:auto;padding-top:8px}
+.foot{margin-top:auto;padding-top:16px}
 .actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
 .btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 16px;border-radius:8px;
   border:1px solid var(--muted);color:var(--ink);font-weight:500;text-decoration:none;text-align:center}
@@ -92,12 +91,6 @@ a:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
       <p class="short">Your lifetime at a glance.</p>
       <!-- /store-text -->
       </div></div>
-    <div class="desc">
-      <!-- store-text time-alive full -->
-      <p>See how long you've been alive, and the unwritten years ahead.</p>
-      <p>Shift between scales to put that time in perspective, from whole years down to seconds slipping through an hourglass.</p>
-      <!-- /store-text -->
-    </div>
     <div class="foot">
       <div class="actions"><a class="btn primary" href="https://time-alive.ahordeobees.com/"><span>Open the<span class="vh"> Time Alive</span> web app</span></a><a class="btn" href="https://groups.google.com/g/ahordeobees-time-alive" rel="noopener"><span>Join the<span class="vh"> Time Alive</span> Android test</span><svg class="out" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="vh"> (Google Groups)</span></a></div>
       <p class="note">Android testing runs through Google: join the testing group, then opt in on Google&nbsp;Play.</p>
@@ -110,13 +103,6 @@ a:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
       <p class="short">An hourglass countdown and count-up timer.</p>
       <!-- /store-text -->
       </div></div>
-    <div class="desc">
-      <!-- store-text hourglass-timer full -->
-      <p>An hourglass countdown and count-up timer with animated falling sand blocks for seconds and shrinking high-visibility rings for minutes and hours.</p>
-      <p>When time is up, a timer can blink, vibrate, sound an alarm, or any mix of the three.</p>
-      <p>Make your own presets or add widgets for quick access.</p>
-      <!-- /store-text -->
-    </div>
     <div class="foot">
       <div class="actions"><a class="btn primary" href="https://hourglass-timer.ahordeobees.com/"><span>Open the<span class="vh"> Hourglass Timer</span> web app</span></a><a class="btn" href="https://groups.google.com/g/ahordeobees-hourglass-timer" rel="noopener"><span>Join the<span class="vh"> Hourglass Timer</span> Android test</span><svg class="out" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="vh"> (Google Groups)</span></a></div>
       <p class="note">Android testing runs through Google: join the testing group, then opt in on Google&nbsp;Play.</p>
