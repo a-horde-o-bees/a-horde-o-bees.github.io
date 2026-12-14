@@ -4,10 +4,10 @@ The images used on the Google Play developer page. They are kept here for safeke
 
 | File | What it is |
 |---|---|
-| `developer-icon-512.png` | The developer icon in use: the bee, tilted 30° along the honeycomb, on black. |
+| `developer-icon-bee-512.png` | The developer icon in use: the bee, tilted 30° along the honeycomb, on black. |
 | `developer-header-4096x2304.png` | The developer page header in use: six bees on a black honeycomb. |
-| `developer-icon-alt-hexagons-512.png` | An alternative icon: seven hexagons on black, the upper right one amber. |
+| `developer-icon-honeycomb-512.png` | An alternative icon: a honeycomb of seven hexagons on black, the upper right one amber. |
 | `bee.svg` | The bee as a vector drawing, upright, on a transparent background. |
-| `hexagons.svg` | The seven hexagons as a vector drawing. |
+| `honeycomb.svg` | The honeycomb as a vector drawing. |
 
 Google Play asks for a 512 × 512 icon and a 4096 × 2304 header, each a 24-bit PNG or JPEG with no transparency and under 1 MB.
